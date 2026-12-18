@@ -9,6 +9,10 @@ permalink: /publications/
 
 <h2 style="color:black;"> <strong>Conference Presentations with Proceedings (refereed)</strong> </h2>
 
+&nbsp;&nbsp;&nbsp; **Baseman, C. M.**, et al. (2027). A Precarity Perspective on LLMs for Health Information Seeking in Under-Resourced City and Rural Communities. To Appear in Proceedings of the 2027 **CHI** Conference on Human Factors in Computing Systems.
+
+&nbsp;&nbsp;&nbsp; Ghahremani, S., **Baseman, C. M.**, et al. (2027). Evaluating Mobile-Captured Gait Visualizations with Experts and Rural Community Members Living with Diabetes. To Appear in In Proceedings of the 2027 **CHI** Conference on Human Factors in Computing Systems. 
+
 &nbsp;&nbsp;&nbsp; **Baseman, C. M.**, et al. (2026). Designing with Medical Mistrust: Perspectives from Black Older Adults in Publicly Subsidized Housing. In Proceedings of the 2026 **CHI** Conference on Human Factors in Computing Systems. <a href= "https://doi.org/10.1145/3772318.3791524">https://doi.org/10.1145/3772318.3791524</a> 
 
 &nbsp;&nbsp;&nbsp; **Baseman, C. M.*** & Ryu, M.* et al. (2026).  Human-centered Perspectives on a Clinical Decision Support System for Intensive Outpatient Veteran PTSD Care. In Proceedings of the 2026 **CHI** Conference on Human Factors in Computing Systems. <a href= "https://doi.org/10.1145/3772318.3791575">https://doi.org/10.1145/3772318.3791575 </a>  (*equal contribution)
